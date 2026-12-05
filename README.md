@@ -1,0 +1,2 @@
+# Vegetable-Business-Website-Inventory-Management-System
+A Bilingual (English and Marathi) website for a local wholesale vegetable business. - Smart search with multilingual and typo-tolerant matching. - Product catalogue with pricing. - Supabase-powered admin authentication. - Admin dashboard for product, price and availability management. Successfully tested and handed over for live business use.
