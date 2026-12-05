@@ -23,4 +23,51 @@ It includes a customer-facing website and a dedicated admin dashboard, allowing 
 - Search vegetables using English names.
 - Search using Marathi names (Devanagari script).
 - Supports transliterated names such as "Gajar" and "गाजर".
-- Handles supported spelling variations and minor typing mistakes
+- Handles supported spelling variations and minor typing mistakes to help customers find the correct vegetable.
+
+### 3. Vegetable Catalogue
+- Browse available vegetables.
+- View product information and pricing.
+- Search and navigate through the catalogue.
+- Check product availability.
+
+### 4. Admin Dashboard
+A dedicated dashboard that allows the authorised shop owner to manage the website without requiring developer assistance for routine updates.
+
+Admin capabilities include:
+- Add new vegetables.
+- Edit existing product information.
+- Update vegetable prices according to daily or weekly market rates.
+- Remove vegetables from the catalogue.
+- Mark products as available or unavailable.
+- Manage product listings independently.
+
+### 5. Authentication & Database
+- Supabase authentication for admin access.
+- Database integration for managing product information.
+- Restricted administrative access.
+- Centralised product and price management.
+
+## Technology Used
+
+- **Supabase:** Authentication and backend database services.
+- **GitHub Pages:** Public website hosting.
+- **Frontend:** Add the actual frontend languages and technologies used in this project.
+
+## Real-World Implementation
+
+This is not just a demonstration or academic project.
+
+The website was developed around an actual business requirement, tested, deployed publicly and handed over to the business owner.
+
+The owner can independently access the admin dashboard and manage vegetable prices, product listings and availability as required.
+
+## Project Objective
+
+The main objective is to make everyday business operations easier through a simple digital platform while improving accessibility for customers through bilingual support and smart search functionality.
+
+---
+
+**Project Status:** Live and deployed
+
+**Project Type:** Real-world business website and inventory management system
